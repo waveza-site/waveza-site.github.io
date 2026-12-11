@@ -29,3 +29,6 @@ summary{cursor:pointer;font-weight:600}
 .shots figure{margin:0}
 .shots figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px}
 .shots img{aspect-ratio:auto;height:auto}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.chip{padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.muted{color:var(--muted)}
