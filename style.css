@@ -32,3 +32,8 @@ summary{cursor:pointer;font-weight:600}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
 .chip{padding:8px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px}
 .muted{color:var(--muted)}
+header .wrap{flex-wrap:wrap;height:auto;min-height:64px;padding-top:8px;padding-bottom:8px;gap:8px}
+#lang{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin-inline-start:16px;font-size:14px}
+html[dir=rtl] nav a{margin-left:0;margin-right:20px}
+html[dir=rtl] .note{border-left:0;border-right:3px solid var(--b);border-radius:12px 0 0 12px}
+.card b{display:inline-block;margin-inline-end:8px}
