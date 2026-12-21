@@ -2,5 +2,5 @@
   "latest_version": "1.0",
   "app_store_url": "",
   "free": { "min_version": "1.0", "notify_update": true },
-  "pro":  { "min_version": "1.0", "notify_update": false }
+  "pro":  { "min_version": "1.0", "notify_update": true }
 }
